@@ -1,4 +1,5 @@
 
+
 MongoQ
 ============================
 
@@ -83,7 +84,7 @@ Provide a simple [connection string][connection string]
 >     //connection string
 >     db = mongoq("mongodb://localhost/testdb"); 
 >
->     // Connect and login to the "testdb" database as user "admin" with passowrd "foobar"
+>     // Connect and login to the "testdb" database as user "admin" with password "foobar"
 >     db = mongoq("mongodb://admin:foobar@localhost:27017/testdb?poolSize=2");
 >
 >     //Repl set servers
